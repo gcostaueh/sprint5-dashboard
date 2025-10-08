@@ -23,4 +23,4 @@ O aplicativo web exibe visualizações interativas de dados de anúncios de vend
 
 ## Deploy
 O app está disponível em:  
-👉 https://<SEU_APP>.onrender.com/
+👉 https://sprint5-dashboard-4x97.onrender.com
