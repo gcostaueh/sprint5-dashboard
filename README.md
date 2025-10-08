@@ -1,12 +1,12 @@
 # Dashboard de Anúncios de Carros 🚗
 
-Este projeto foi desenvolvido como parte da Sprint 5 do curso de Python.
+Este projeto foi desenvolvido como parte da Sprint 5 do Curso para Cientista de Dados da TripleTen
 
 O aplicativo web exibe visualizações interativas de dados de anúncios de vendas de carros.
 
 ## Funcionalidades
-- Exibe um histograma do odômetro dos veículos
-- Exibe um gráfico de dispersão entre preço e odômetro
+- Exibe um histograma dos veículos
+- Exibe um gráfico de dispersão dos veículos
 - Possui botões interativos para gerar os gráficos
 
 ## Como executar localmente
